@@ -1,6 +1,5 @@
 ## 📋 **README.md**
 
-```markdown
 # 🎧 Audiophile E-commerce Website
 
 A pixel-perfect, responsive e-commerce website for high-end audio equipment, built with Next.js, TypeScript, and Convex.
@@ -139,5 +138,4 @@ This project fulfills Stage 3a requirements:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-```
 
